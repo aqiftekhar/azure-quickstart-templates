@@ -13,6 +13,8 @@ import azure.mgmt.network
 from azure.common.credentials import ServicePrincipalCredentials
 from azure.mgmt.network import NetworkManagementClient, NetworkManagementClientConfiguration
 
+import utils.transport
+import utils.session
 def prepare_storage(settings):
     default_storage_account_name = settings["DEFAULT_STORAGE_ACCOUNT_NAME"]
     storage_access_key = settings["STORAGE_ACCESS_KEY"]
